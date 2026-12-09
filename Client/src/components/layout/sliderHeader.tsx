@@ -4,11 +4,11 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import '../../assets/styles/slider.css';
 
 
-import desk1 from "../../../dist/assets/mopimo.jpeg";
+import desk1 from "../../assets/images/mopimo.jpeg";
 import desk2 from "../../assets/images/pic3d.webp"
 import desk3 from "../../assets/images/pic1d.webp";
 
-import mobile1 from "../../../dist/assets/mopides.jpeg";
+import mobile1 from "../../assets/images/mopides.jpeg";
 import mobile2 from "../../assets/images/pic1.webp";
 import mobile3 from "../../assets/images/pic2.webp";
 
